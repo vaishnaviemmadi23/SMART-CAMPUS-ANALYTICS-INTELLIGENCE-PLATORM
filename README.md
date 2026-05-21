@@ -41,4 +41,4 @@ An advanced analytics dashboard built using Google Sheets and Excel to monitor s
 - Settings
 
 ## Author
-Dayanand
+Sai vaishnavi
